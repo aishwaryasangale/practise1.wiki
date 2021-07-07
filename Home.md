@@ -1,4 +1,4 @@
-**1)what is difference between Interfaces and Abstract Class.**
+**1)What is difference between Interfaces and Abstract Class.**
 Interface-  1)Interface supports multiple inheritance.
             2)Interface has only static and final variables.
 	    3)interface keyword used for declaration.
